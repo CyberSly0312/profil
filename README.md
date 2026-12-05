@@ -77,12 +77,20 @@ Practical cybersecurity learning through hands-on challenges, labs and exercises
 
 ## GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CyberSly0312&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberSly0312&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</p>
+## GitHub Statistics
 
----
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=CyberSly0312&show_icons=true&hide_border=true&rank_icon=github&theme=transparent"
+    height="165"
+    alt="GitHub statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberSly0312&layout=compact&hide_border=true&theme=transparent"
+    height="165"
+    alt="Most used languages"
+  />
+</p>
 
 ## Let's Connect | Restons en contact
 
