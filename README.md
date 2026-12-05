@@ -1,38 +1,38 @@
-<!-- ==================== HEADER ==================== -->
+\<!-- ==================== HEADER ==================== -->
 
-<p align="center">
-&#x20; <img
+\<p align="center">
+&#x20; \<img
 &#x20;   src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102A35,100:00C7D9&height=190&section=header&text=SYLVESTRE%20ZONGO&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=CYBERSECURITY%20%7C%20IAM%20%7C%20SECURITY%20OPERATIONS&descSize=15&descAlignY=58&descColor=00C7D9](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:102A35,100:00C7D9\&height=190\&section=header\&text=SYLVESTRE%20ZONGO\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn\&desc=CYBERSECURITY%20%7C%20IAM%20%7C%20SECURITY%20OPERATIONS\&descSize=15\&descAlignY=58\&descColor=00C7D9)"
 &#x20;   width="100%"
 &#x20;   alt="Sylvestre Zongo - Cybersecurity"
 &#x20; />
-</p>
+\</p>
 
-<p align="center">
-&#x20; <a href="[https://cybersly0312.github.io](https://cybersly0312.github.io)">
-&#x20;   <img src="[https://img.shields.io/badge/PORTFOLIO-00C7D9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-00C7D9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
-&#x20; </a>
-&#x20; <a href="[https://www.linkedin.com/in/n-w-sylvestre-zongo-61579a20/](https://www.linkedin.com/in/n-w-sylvestre-zongo-61579a20/)">
-&#x20;   <img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; </a>
-&#x20; <a href="[https://tryhackme.com/p/BoldGuy](https://tryhackme.com/p/BoldGuy)">
-&#x20;   <img src="[https://img.shields.io/badge/TRYHACKME-C11111?style=for-the-badge&logo=tryhackme&logoColor=white](https://img.shields.io/badge/TRYHACKME-C11111?style=for-the-badge\&logo=tryhackme\&logoColor=white)" alt="TryHackMe"/>
-&#x20; </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://cybersly0312.github.io](https://cybersly0312.github.io)">
+&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-00C7D9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-00C7D9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/n-w-sylvestre-zongo-61579a20/](https://www.linkedin.com/in/n-w-sylvestre-zongo-61579a20/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://tryhackme.com/p/BoldGuy](https://tryhackme.com/p/BoldGuy)">
+&#x20;   \<img src="[https://img.shields.io/badge/TRYHACKME-C11111?style=for-the-badge&logo=tryhackme&logoColor=white](https://img.shields.io/badge/TRYHACKME-C11111?style=for-the-badge\&logo=tryhackme\&logoColor=white)" alt="TryHackMe"/>
+&#x20; \</a>
+\</p>
 
-<p align="center">
+\<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=00C7D9&center=true&vCenter=true&width=650&lines=Cybersecurity+Student+%7C+Developer;Exploring+SOC+%26+Identity+Access+Management;Linux+%7C+Networking+%7C+Security+Monitoring;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=16\&duration=3000\&pause=1000\&color=00C7D9\&center=true\&vCenter=true\&width=650\&lines=Cybersecurity+Student+%7C+Developer;Exploring+SOC+%26+Identity+Access+Management;Linux+%7C+Networking+%7C+Security+Monitoring;Always+Learning.+Always+Building)." alt="Typing introduction"/>
-</p>
+\</p>
 
 ---
 
-<!-- ==================== ABOUT ==================== -->
+\<!-- ==================== ABOUT ==================== -->
 
 ## `01 / About Me`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 🇬🇧 English
 
@@ -59,13 +59,13 @@ J'apprends principalement par la pratique, les laboratoires et la réalisation d
 
 ---
 
-<!-- ==================== FOCUS ==================== -->
+\<!-- ==================== FOCUS ==================== -->
 
 ## `02 / Areas of Focus`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 🔐 Security Operations
 
@@ -98,27 +98,27 @@ J'apprends principalement par la pratique, les laboratoires et la réalisation d
 - Database management
 - Secure development practices
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<!-- ==================== TECHNOLOGIES ==================== -->
+\<!-- ==================== TECHNOLOGIES ==================== -->
 
 ## `03 / Technologies & Tools`
 
 **Programming & Web**
 
-<p>
-&#x20; <img src="[https://skillicons.dev/icons?i=python,php,js,html,css,mysql](https://skillicons.dev/icons?i=python,php,js,html,css,mysql)" alt="Programming technologies"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,php,js,html,css,mysql](https://skillicons.dev/icons?i=python,php,js,html,css,mysql)" alt="Programming technologies"/>
+\</p>
 
 **Systems & Infrastructure**
 
-<p>
+\<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,bash,git,github](https://skillicons.dev/icons?i=linux,ubuntu,debian,docker,bash,git,github)" alt="Systems and infrastructure"/>
-</p>
+\</p>
 
 **Cybersecurity & Networking**
 
