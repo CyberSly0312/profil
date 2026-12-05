@@ -77,7 +77,6 @@ Practical cybersecurity learning through hands-on challenges, labs and exercises
 
 ## GitHub Statistics
 
-## GitHub Statistics
 
 <p align="center">
   <img
