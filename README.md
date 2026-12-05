@@ -1,7 +1,7 @@
 <!-- ==================== HEADER ==================== -->
 
 <p align="center">
-&#x20; \<img
+&#x20; <img
 &#x20;   src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102A35,100:00C7D9&height=190&section=header&text=SYLVESTRE%20ZONGO&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=CYBERSECURITY%20%7C%20IAM%20%7C%20SECURITY%20OPERATIONS&descSize=15&descAlignY=58&descColor=00C7D9](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:102A35,100:00C7D9\&height=190\&section=header\&text=SYLVESTRE%20ZONGO\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn\&desc=CYBERSECURITY%20%7C%20IAM%20%7C%20SECURITY%20OPERATIONS\&descSize=15\&descAlignY=58\&descColor=00C7D9)"
 &#x20;   width="100%"
 &#x20;   alt="Sylvestre Zongo - Cybersecurity"
