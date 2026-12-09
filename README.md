@@ -12,7 +12,7 @@
 &#x20; <a href="[https://cybersly0312.github.io](https://cybersly0312.github.io)">
 &#x20;   <img src="[https://img.shields.io/badge/PORTFOLIO-00C7D9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-00C7D9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
 &#x20; </a>
-&#x20; \<a href="[https://www.linkedin.com/in/n-w-sylvestre-zongo-61579a20/](https://www.linkedin.com/in/n-w-sylvestre-zongo-61579a20/)">
+&#x20; <a href="[https://www.linkedin.com/in/n-w-sylvestre-zongo-61579a20/](https://www.linkedin.com/in/n-w-sylvestre-zongo-61579a20/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
 &#x20; \</a>
 &#x20; \<a href="[https://tryhackme.com/p/BoldGuy](https://tryhackme.com/p/BoldGuy)">
