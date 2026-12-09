@@ -22,11 +22,11 @@
 
 \<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=00C7D9&center=true&vCenter=true&width=650&lines=Cybersecurity+Student+%7C+Developer;Exploring+SOC+%26+Identity+Access+Management;Linux+%7C+Networking+%7C+Security+Monitoring;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=16\&duration=3000\&pause=1000\&color=00C7D9\&center=true\&vCenter=true\&width=650\&lines=Cybersecurity+Student+%7C+Developer;Exploring+SOC+%26+Identity+Access+Management;Linux+%7C+Networking+%7C+Security+Monitoring;Always+Learning.+Always+Building)." alt="Typing introduction"/>
-\</p>
+</p>
 
 ---
 
-\<!-- ==================== ABOUT ==================== -->
+<!-- ==================== ABOUT ==================== -->
 
 ## `01 / About Me`
 
